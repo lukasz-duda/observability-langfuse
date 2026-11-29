@@ -13,9 +13,20 @@ https://langfuse.com/self-hosting/deployment/docker-compose#walkthrough
 Set keys and add trace:
 
 ```bash
-export LANGFUSE_PUBLIC_KEY="pk-lf-2002cd4c-5c30-4b11-aaba-9fe7df4a9570"
-export LANGFUSE_SECRET_KEY="sk-lf-42c77a9b-c066-47c9-9069-70059beae1c4"
+export LANGFUSE_PUBLIC_KEY="pk-lf-<your-public-key>"
+export LANGFUSE_SECRET_KEY="sk-lf-<your-secret-key>"
 ./test.sh
+```
+
+To run the OpenAI demo, configure `openai-demo/.env` with your Langfuse keys
+(the public key starts with `pk-lf-`, and the secret key starts with `sk-lf-`),
+`LANGFUSE_BASE_URL=http://localhost:3000`, and your OpenAI-compatible API key
+and base URL. Then run:
+
+```bash
+cd openai-demo
+npm install
+npm start
 ```
 
 Read more:
